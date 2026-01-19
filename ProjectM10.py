@@ -333,7 +333,6 @@ def CheckOut():
 
 #----------------------------------------------------------------------------------------------------------------------------------------
 #Main Program
-# main program
 def main(): 
     # Calls function to display the start of project
     projectStart()
